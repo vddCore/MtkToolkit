@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MtkLogo", "Libraries\MtkLogo\MtkLogo.csproj", "{D3CEB620-A1FB-49DC-A1B8-10C03201E781}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MtkImage", "Libraries\MtkImage\MtkImage.csproj", "{E25A32E7-2177-49F1-9CD3-FD7C401B71C1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mtlogo", "Utilities\mtlogo\mtlogo.csproj", "{43F04A79-0168-4BD5-911D-C159AF7C0BB4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Libraries", "Libraries", "{8AB53B15-4CB6-4BE3-B785-C71B4C8D13F3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Utilities", "Utilities", "{CB415987-40B5-4148-81C0-0B87361B04DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mtimage", "Utilities\mtimage\mtimage.csproj", "{F0B242CC-59E4-489E-912D-731A136222EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D3CEB620-A1FB-49DC-A1B8-10C03201E781}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3CEB620-A1FB-49DC-A1B8-10C03201E781}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3CEB620-A1FB-49DC-A1B8-10C03201E781}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3CEB620-A1FB-49DC-A1B8-10C03201E781}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E25A32E7-2177-49F1-9CD3-FD7C401B71C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E25A32E7-2177-49F1-9CD3-FD7C401B71C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E25A32E7-2177-49F1-9CD3-FD7C401B71C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E25A32E7-2177-49F1-9CD3-FD7C401B71C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43F04A79-0168-4BD5-911D-C159AF7C0BB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43F04A79-0168-4BD5-911D-C159AF7C0BB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43F04A79-0168-4BD5-911D-C159AF7C0BB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43F04A79-0168-4BD5-911D-C159AF7C0BB4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F0B242CC-59E4-489E-912D-731A136222EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0B242CC-59E4-489E-912D-731A136222EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0B242CC-59E4-489E-912D-731A136222EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0B242CC-59E4-489E-912D-731A136222EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D3CEB620-A1FB-49DC-A1B8-10C03201E781} = {8AB53B15-4CB6-4BE3-B785-C71B4C8D13F3}
+		{E25A32E7-2177-49F1-9CD3-FD7C401B71C1} = {8AB53B15-4CB6-4BE3-B785-C71B4C8D13F3}
+		{43F04A79-0168-4BD5-911D-C159AF7C0BB4} = {CB415987-40B5-4148-81C0-0B87361B04DD}
+		{F0B242CC-59E4-489E-912D-731A136222EB} = {CB415987-40B5-4148-81C0-0B87361B04DD}
+	EndGlobalSection
+EndGlobal
